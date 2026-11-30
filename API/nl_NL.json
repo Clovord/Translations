@@ -307,6 +307,7 @@
   "400416": "Classification-actions moeten een lijst zijn",
   "400417": "Ongeldige classification expires_at tijdstempel",
   "400418": "Ongeldige classification expires_in duur",
+  "400419": "Google Play heeft deze promote geweigerd. Controleer de trackstatus en probeer opnieuw",
   "401000": "Ongeautoriseerd",
   "401001": "Ontbrekend of ongeldig token",
   "401002": "Ongeldig MFA-token",

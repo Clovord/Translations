@@ -322,6 +322,7 @@
   "400416": "Classification-Actions müssen eine Liste sein",
   "400417": "Ungültiger Classification expires_at Zeitstempel",
   "400418": "Ungültige Classification expires_in Dauer",
+  "400419": "Google Play hat dieses Promote abgelehnt. Track-Status prüfen und erneut versuchen",
   "401000": "Unbefugt",
   "401001": "Fehlende oder ungültige Token",
   "401002": "Invalid MFA token",

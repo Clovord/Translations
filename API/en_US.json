@@ -371,6 +371,7 @@
   "400416": "Classification actions must be a list",
   "400417": "Invalid classification expires_at timestamp",
   "400418": "Invalid classification expires_in duration",
+  "400419": "Google Play rejected this promote. Check the track state and retry",
   "401000": "Unauthorized",
   "401001": "Unauthorized - MultiStatus",
   "401002": "Invalid MFA token",
