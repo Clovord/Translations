@@ -1237,5 +1237,18 @@
   "404106": "Onbekende shop-collectible",
   "404113": "Onbekend geo-land",
   "404114": "Onbekende geo-landvertegenwoordiger",
-  "409011": "Er bestaat al een account met dit e-mailadres"
+  "409011": "Er bestaat al een account met dit e-mailadres",
+  "BASE_TYPE_REQUIRED": "Dit veld is verplicht",
+  "BASE_TYPE_MISMATCH": "Waarde moet van het type {expected} zijn",
+  "BASE_TYPE_CHOICES": "Waarde moet een van ({choices}) zijn",
+  "BASE_TYPE_INVALID": "Waarde is ongeldig",
+  "BASE_TYPE_MAX_LENGTH": "Mag maximaal {max} tekens bevatten",
+  "BASE_TYPE_MIN_LENGTH": "Moet minstens {min} tekens bevatten",
+  "BASE_TYPE_MAX_VALUE": "Moet kleiner dan of gelijk aan {max} zijn",
+  "BASE_TYPE_MIN_VALUE": "Moet groter dan of gelijk aan {min} zijn",
+  "BASE_TYPE_MAX_ITEMS": "Mag maximaal {max} items bevatten",
+  "BASE_TYPE_MIN_ITEMS": "Moet minstens {min} items bevatten",
+  "BASE_BODY_REQUIRED": "Request body is verplicht",
+  "BASE_BODY_INVALID_JSON": "Request body moet geldige JSON zijn",
+  "BASE_BODY_NOT_OBJECT": "Request body moet van het type {expected} zijn"
 }

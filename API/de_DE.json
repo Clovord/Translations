@@ -1257,5 +1257,18 @@
   "email_developer_application_activated_title": "Anwendung aktiviert",
   "email_developer_application_activated_body": "Das Team hat {application} aktiviert. Dein Bot kann die API wieder nutzen.",
   "404096": "Unbekannte OAuth-Autorisierung",
-  "409011": "Ein Konto mit dieser E-Mail-Adresse existiert bereits"
+  "409011": "Ein Konto mit dieser E-Mail-Adresse existiert bereits",
+  "BASE_TYPE_REQUIRED": "Dieses Feld ist erforderlich",
+  "BASE_TYPE_MISMATCH": "Wert muss vom Typ {expected} sein",
+  "BASE_TYPE_CHOICES": "Wert muss einer von ({choices}) sein",
+  "BASE_TYPE_INVALID": "Wert ist ungültig",
+  "BASE_TYPE_MAX_LENGTH": "Darf höchstens {max} Zeichen lang sein",
+  "BASE_TYPE_MIN_LENGTH": "Muss mindestens {min} Zeichen lang sein",
+  "BASE_TYPE_MAX_VALUE": "Muss kleiner oder gleich {max} sein",
+  "BASE_TYPE_MIN_VALUE": "Muss größer oder gleich {min} sein",
+  "BASE_TYPE_MAX_ITEMS": "Darf höchstens {max} Einträge enthalten",
+  "BASE_TYPE_MIN_ITEMS": "Muss mindestens {min} Einträge enthalten",
+  "BASE_BODY_REQUIRED": "Request-Body ist erforderlich",
+  "BASE_BODY_INVALID_JSON": "Request-Body muss gültiges JSON sein",
+  "BASE_BODY_NOT_OBJECT": "Request-Body muss vom Typ {expected} sein"
 }
