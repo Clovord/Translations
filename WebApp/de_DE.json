@@ -2132,6 +2132,7 @@
   "cJ6kLm7Nn8OpQrSu": "CDN-Hash für das Badge-Icon.",
   "dK7lMn8Oo9PqRsTv": "Aufgelöste Icon-URL, wenn <code>icon_hash</code> gesetzt ist.",
   "eL8mNo9Pp0QrStUw": "Optionaler Legacy-Anzeigeflag-Name. Besitz wird nicht in User-Flags gespeichert.",
+  "kT9uVw3XyZ6aB2cD": "Optionale Stufen in Reihenfolge. Jede Stufe hat einen Schlüssel, einen Namen, optional eine Kurzbezeichnung, eine Beschreibung und ein hochgeladenes Icon. Die Freischaltung legt die Plattform fest.",
   "fM9nOp0Qq1RsTuVx": "Badge-Snowflake-ID.",
   "gN0oPq1Rr2StUvWy": "Stabiler Katalog-Key für Zuweisungen.",
   "hO1pQq2Ss3TuVwXy": "Auf <code>remove</code> setzen oder leeren String senden, um <code>link</code> zu löschen.",
@@ -3730,5 +3731,11 @@
   "IM8OncfAebFP": "noch verfügbar",
   "lzwmOGfSMVbt": "Statische Emoji",
   "KUoqz9EDsdIb": "Slots verfügbar",
-  "MLiSW8T1urk7": "Animierte Emoji"
+  "MLiSW8T1urk7": "Animierte Emoji",
+  "kR7mQp2nVxL4": "Raid",
+  "pL8wTc3YbN6s": "Beitrittsschutz ist an",
+  "qM9xUd4ZcO7t": "Neue Mitglieder brauchen 30 Minuten lang eine bestätigte E-Mail.",
+  "sO1zWf6BeQ9v": "Die Verbindung ist ausgelastet. Sie wird in wenigen Sekunden neu aufgebaut.",
+  "tP2aXg7CfR0w": "Dieser Server ist vorübergehend gesperrt. Neue Mitglieder brauchen eine bestätigte E-Mail.",
+  "uQ3bYh8DhT2y": "Server"
 }

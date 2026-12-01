@@ -2388,6 +2388,7 @@
   "cJ6kLm7Nn8OpQrSu": "CDN-hash voor het badge-icoon.",
   "dK7lMn8Oo9PqRsTv": "Opgeloste icon-URL wanneer <code>icon_hash</code> aanwezig is.",
   "eL8mNo9Pp0QrStUw": "Optionele legacy-weergavenaam voor flags. Eigendom staat niet in user flags.",
+  "kT9uVw3XyZ6aB2cD": "Optionele niveaus op volgorde. Elk niveau heeft een sleutel, een naam, optioneel een label, een beschrijving en een geüpload pictogram. Ontgrendelregels liggen vast in het platform.",
   "fM9nOp0Qq1RsTuVx": "Badge-snowflake-id.",
   "gN0oPq1Rr2StUvWy": "Stabiele catalogus-key voor toewijzingen.",
   "hO1pQq2Ss3TuVwXy": "Zet op <code>remove</code> of stuur een lege string om <code>link</code> te wissen.",
@@ -3307,5 +3308,11 @@
   "IM8OncfAebFP": "nog beschikbaar",
   "lzwmOGfSMVbt": "Statische emoji",
   "KUoqz9EDsdIb": "slots beschikbaar",
-  "MLiSW8T1urk7": "Geanimeerde emoji"
+  "MLiSW8T1urk7": "Geanimeerde emoji",
+  "kR7mQp2nVxL4": "Raid",
+  "pL8wTc3YbN6s": "Deelnamebescherming staat aan",
+  "qM9xUd4ZcO7t": "Nieuwe leden hebben 30 minuten lang een bevestigd e-mailadres nodig.",
+  "sO1zWf6BeQ9v": "De verbinding is druk. Die wordt over een paar seconden opnieuw opgebouwd.",
+  "tP2aXg7CfR0w": "Deze server is tijdelijk vergrendeld. Nieuwe leden hebben een bevestigd e-mailadres nodig.",
+  "uQ3bYh8DhT2y": "Server"
 }

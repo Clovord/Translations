@@ -2463,6 +2463,7 @@
   "cJ6kLm7Nn8OpQrSu": "CDN hash for the badge icon asset.",
   "dK7lMn8Oo9PqRsTv": "Resolved icon URL when <code>icon_hash</code> is present.",
   "eL8mNo9Pp0QrStUw": "Optional legacy display flag name. Ownership is not stored in user flags.",
+  "kT9uVw3XyZ6aB2cD": "Optional ordered tiers. Each tier has a key, a name, an optional label, an optional description, and an optional uploaded icon. Unlock rules are fixed by the platform.",
   "fM9nOp0Qq1RsTuVx": "Badge snowflake identifier.",
   "gN0oPq1Rr2StUvWy": "Stable catalog key referenced by assignments.",
   "hO1pQq2Ss3TuVwXy": "Set to <code>remove</code> or send an empty string to clear <code>link</code>.",
@@ -4321,5 +4322,11 @@
   "IM8OncfAebFP": "available to upload",
   "lzwmOGfSMVbt": "Static emoji",
   "KUoqz9EDsdIb": "slots available",
-  "MLiSW8T1urk7": "Animated emoji"
+  "MLiSW8T1urk7": "Animated emoji",
+  "kR7mQp2nVxL4": "Raid",
+  "pL8wTc3YbN6s": "Join protection is on",
+  "qM9xUd4ZcO7t": "New members need a verified email for 30 minutes.",
+  "sO1zWf6BeQ9v": "Connection is busy. It will reconnect in a few seconds.",
+  "tP2aXg7CfR0w": "This server is temporarily locked. New members need a verified email.",
+  "uQ3bYh8DhT2y": "Server"
 }
