@@ -4364,5 +4364,11 @@
   "mQ8vLp3nXc6": "About",
   "rT6kHm2nYp8": "This badge can no longer be obtained.",
   "qW5nLt8cYb1": "Select a badge",
-  "vN3pQx8mLw4": "Whether this badge can still be obtained. False when it is no longer awarded."
+  "vN3pQx8mLw4": "Whether this badge can still be obtained. False when it is no longer awarded.",
+  "lV8AqvJwENhpSS": "Report create payload",
+  "4xsWaOQR2n5bKq": "Ticket create payload",
+  "T83cVm4IeSXgI8": "Nullable reporter user snowflake",
+  "zZzveh7I1CweMQ": "Nullable ticket owner user snowflake",
+  "dnCNkZde4PtgKF": "Ticket subject",
+  "nM31XVnlv8nc4E": "Staff-only live event. Delivered to accounts with staff access for dashboard notifications."
 }

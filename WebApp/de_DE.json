@@ -3773,5 +3773,11 @@
   "mQ8vLp3nXc6": "\u00dcber",
   "rT6kHm2nYp8": "Dieses Abzeichen kann nicht mehr erhalten werden.",
   "qW5nLt8cYb1": "Abzeichen ausw\u00e4hlen",
-  "vN3pQx8mLw4": "Ob dieses Abzeichen noch erhalten werden kann. False, wenn es nicht mehr vergeben wird."
+  "vN3pQx8mLw4": "Ob dieses Abzeichen noch erhalten werden kann. False, wenn es nicht mehr vergeben wird.",
+  "lV8AqvJwENhpSS": "Report-Create-Nutzlast",
+  "4xsWaOQR2n5bKq": "Ticket-Create-Nutzlast",
+  "T83cVm4IeSXgI8": "Nullable Reporter-User-Snowflake",
+  "zZzveh7I1CweMQ": "Nullable Ticket-Besitzer-User-Snowflake",
+  "dnCNkZde4PtgKF": "Ticket-Betreff",
+  "nM31XVnlv8nc4E": "Nur für Staff. Wird an Konten mit Staff-Zugriff für Dashboard-Benachrichtigungen zugestellt."
 }
